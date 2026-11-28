@@ -2665,6 +2665,14 @@
           "penalties": 0
         },
         {
+          "name": "Adrián",
+          "team": "Málaga CF",
+          "matches": 10,
+          "goals": 7,
+          "assistsInScorerFeed": 1,
+          "penalties": 0
+        },
+        {
           "name": "Roberto Fernández",
           "team": "RCD Espanyol",
           "matches": 13,
@@ -2675,15 +2683,23 @@
         {
           "name": "Sergio Camello",
           "team": "Rayo Vallecano",
-          "matches": 13,
+          "matches": 14,
           "goals": 7,
           "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
+          "name": "Alejandro Grimaldo",
+          "team": "Atlético Madrid",
+          "matches": 14,
+          "goals": 6,
+          "assistsInScorerFeed": 2,
+          "penalties": 4
+        },
+        {
           "name": "Fer Niño",
           "team": "Elche CF",
-          "matches": 13,
+          "matches": 14,
           "goals": 6,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -2699,26 +2715,10 @@
         {
           "name": "Álex Baena",
           "team": "Atlético Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 6,
-          "assistsInScorerFeed": 3,
+          "assistsInScorerFeed": 4,
           "penalties": 0
-        },
-        {
-          "name": "Adrián",
-          "team": "Málaga CF",
-          "matches": 9,
-          "goals": 5,
-          "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
-          "name": "Alejandro Grimaldo",
-          "team": "Atlético Madrid",
-          "matches": 13,
-          "goals": 5,
-          "assistsInScorerFeed": 2,
-          "penalties": 3
         },
         {
           "name": "Brugui",
@@ -2745,9 +2745,17 @@
           "penalties": 0
         },
         {
+          "name": "Álex Berenguer",
+          "team": "Athletic Club",
+          "matches": 14,
+          "goals": 5,
+          "assistsInScorerFeed": 4,
+          "penalties": 2
+        },
+        {
           "name": "Giuliano Simeone",
           "team": "Atlético Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 4,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2793,17 +2801,9 @@
           "penalties": 0
         },
         {
-          "name": "Álex Berenguer",
-          "team": "Athletic Club",
-          "matches": 13,
-          "goals": 4,
-          "assistsInScorerFeed": 4,
-          "penalties": 2
-        },
-        {
           "name": "Abdessamad Ezzalzouli",
           "team": "Real Betis",
-          "matches": 10,
+          "matches": 11,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2819,7 +2819,7 @@
         {
           "name": "Bartra",
           "team": "Real Betis",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2867,17 +2867,33 @@
         {
           "name": "Iñaki Williams",
           "team": "Athletic Club",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
-          "assistsInScorerFeed": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
           "name": "Jonathan David",
           "team": "Atlético Madrid",
-          "matches": 10,
+          "matches": 11,
           "goals": 3,
           "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Jorge de Frutos",
+          "team": "Rayo Vallecano",
+          "matches": 12,
+          "goals": 3,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Kang-in Lee",
+          "team": "Atlético Madrid",
+          "matches": 14,
+          "goals": 3,
+          "assistsInScorerFeed": 1,
           "penalties": 0
         },
         {
@@ -2891,6 +2907,14 @@
         {
           "name": "Mikel Oyarzabal",
           "team": "Real Sociedad",
+          "matches": 12,
+          "goals": 3,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Nico Williams",
+          "team": "Athletic Club",
           "matches": 12,
           "goals": 3,
           "assistsInScorerFeed": 2,
@@ -2915,7 +2939,7 @@
         {
           "name": "Rodrigo Riquelme",
           "team": "Real Betis",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2931,7 +2955,7 @@
         {
           "name": "Álvaro García",
           "team": "Rayo Vallecano",
-          "matches": 12,
+          "matches": 13,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2947,7 +2971,7 @@
         {
           "name": "Aitor Paredes Casamichana",
           "team": "Athletic Club",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2987,7 +3011,7 @@
         {
           "name": "Carlos Dotor",
           "team": "Málaga CF",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2995,7 +3019,7 @@
         {
           "name": "Cucho Hernández",
           "team": "Real Betis",
-          "matches": 10,
+          "matches": 11,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3043,7 +3067,7 @@
         {
           "name": "Germán Valera",
           "team": "Elche CF",
-          "matches": 13,
+          "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3051,25 +3075,17 @@
         {
           "name": "Isco",
           "team": "Real Betis",
-          "matches": 13,
+          "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 1
         },
         {
-          "name": "Jorge de Frutos",
-          "team": "Rayo Vallecano",
-          "matches": 11,
-          "goals": 2,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
-          "name": "Kang-in Lee",
+          "name": "Julián Álvarez",
           "team": "Atlético Madrid",
-          "matches": 13,
+          "matches": 10,
           "goals": 2,
-          "assistsInScorerFeed": 1,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -3105,14 +3121,6 @@
           "penalties": 0
         },
         {
-          "name": "Nico Williams",
-          "team": "Athletic Club",
-          "matches": 11,
-          "goals": 2,
-          "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
           "name": "Nicolas Pépé",
           "team": "Villarreal CF",
           "matches": 10,
@@ -3129,9 +3137,17 @@
           "penalties": 0
         },
         {
+          "name": "Oihan Sancet",
+          "team": "Athletic Club",
+          "matches": 10,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
           "name": "Roberto Navarro",
           "team": "Athletic Club",
-          "matches": 13,
+          "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3163,7 +3179,7 @@
         {
           "name": "Andrei Rațiu",
           "team": "Rayo Vallecano",
-          "matches": 10,
+          "matches": 11,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3179,7 +3195,7 @@
         {
           "name": "Buba",
           "team": "Elche CF",
-          "matches": 11,
+          "matches": 12,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3203,7 +3219,7 @@
         {
           "name": "Chupete",
           "team": "Málaga CF",
-          "matches": 13,
+          "matches": 14,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -3267,7 +3283,7 @@
         {
           "name": "Marc Aguado",
           "team": "Elche CF",
-          "matches": 9,
+          "matches": 10,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3275,7 +3291,7 @@
         {
           "name": "Marc Pubill",
           "team": "Atlético Madrid",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3310,14 +3326,6 @@
           "matches": 13,
           "goals": 1,
           "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
-          "name": "Oihan Sancet",
-          "team": "Athletic Club",
-          "matches": 9,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3361,17 +3369,9 @@
           "penalties": 0
         },
         {
-          "name": "Thomas Lemar",
-          "team": "Elche CF",
-          "matches": 9,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
           "name": "Troy Parrott",
           "team": "Real Betis",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3534,6 +3534,11 @@
           "assists": 3
         },
         {
+          "name": "Williams",
+          "team": "Athletic Club",
+          "assists": 3
+        },
+        {
           "name": "Youssouf Fofana",
           "team": "Sevilla FC",
           "assists": 3
@@ -3679,6 +3684,11 @@
           "assists": 2
         },
         {
+          "name": "Nico Williams",
+          "team": "Athletic Club",
+          "assists": 2
+        },
+        {
           "name": "Oyarzabal",
           "team": "Real Sociedad",
           "assists": 2
@@ -3701,11 +3711,6 @@
         {
           "name": "Valverde",
           "team": "Real Madrid",
-          "assists": 2
-        },
-        {
-          "name": "Williams",
-          "team": "Athletic Club",
           "assists": 2
         },
         {
@@ -3849,11 +3854,6 @@
           "assists": 1
         },
         {
-          "name": "Nico Williams",
-          "team": "Athletic Club",
-          "assists": 1
-        },
-        {
           "name": "Omar",
           "team": "RCD Espanyol",
           "assists": 1
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-11-28T02:10:33Z"
+      "updatedAt": "2026-11-28T18:13:23Z"
     }
   },
-  "updatedAt": "2026-11-28T02:10:33Z"
+  "updatedAt": "2026-11-28T18:13:23Z"
 }
