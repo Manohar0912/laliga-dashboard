@@ -2627,8 +2627,8 @@
         {
           "name": "Kylian Mbappé",
           "team": "Real Madrid",
-          "matches": 13,
-          "goals": 13,
+          "matches": 14,
+          "goals": 14,
           "assistsInScorerFeed": 3,
           "penalties": 3
         },
@@ -2707,7 +2707,7 @@
         {
           "name": "Lucas Boyé",
           "team": "Deportivo Alavés",
-          "matches": 12,
+          "matches": 13,
           "goals": 6,
           "assistsInScorerFeed": 1,
           "penalties": 1
@@ -2731,9 +2731,9 @@
         {
           "name": "Jude Bellingham",
           "team": "Real Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 5,
-          "assistsInScorerFeed": 3,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -2779,9 +2779,9 @@
         {
           "name": "Mariano Díaz",
           "team": "Deportivo Alavés",
-          "matches": 13,
+          "matches": 14,
           "goals": 4,
-          "assistsInScorerFeed": 4,
+          "assistsInScorerFeed": 5,
           "penalties": 0
         },
         {
@@ -2811,7 +2811,7 @@
         {
           "name": "Arda Guler",
           "team": "Real Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -2827,7 +2827,7 @@
         {
           "name": "Carlos Espí",
           "team": "Real Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2947,7 +2947,7 @@
         {
           "name": "Yan Diomandé",
           "team": "Real Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2998,6 +2998,14 @@
           "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 4,
+          "penalties": 0
+        },
+        {
+          "name": "Buba",
+          "team": "Elche CF",
+          "matches": 12,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3069,7 +3077,7 @@
           "team": "Elche CF",
           "matches": 14,
           "goals": 2,
-          "assistsInScorerFeed": 1,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -3169,6 +3177,14 @@
           "penalties": 0
         },
         {
+          "name": "Ángel Pérez",
+          "team": "Deportivo Alavés",
+          "matches": 13,
+          "goals": 2,
+          "assistsInScorerFeed": 4,
+          "penalties": 0
+        },
+        {
           "name": "Ademola Lookman",
           "team": "Atlético Madrid",
           "matches": 12,
@@ -3191,14 +3207,6 @@
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 1
-        },
-        {
-          "name": "Buba",
-          "team": "Elche CF",
-          "matches": 12,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
         },
         {
           "name": "Carl Starfelt",
@@ -3315,7 +3323,7 @@
         {
           "name": "Nahuel Tenaglia",
           "team": "Deportivo Alavés",
-          "matches": 13,
+          "matches": 14,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3339,7 +3347,7 @@
         {
           "name": "Pablo Ibáñez Tébar",
           "team": "Deportivo Alavés",
-          "matches": 13,
+          "matches": 14,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3387,17 +3395,9 @@
         {
           "name": "Vinicius Junior",
           "team": "Real Madrid",
-          "matches": 9,
+          "matches": 10,
           "goals": 1,
           "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
-          "name": "Yangel Herrera",
-          "team": "Real Sociedad",
-          "matches": 11,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3434,6 +3434,11 @@
           "assists": 5
         },
         {
+          "name": "Mariano Díaz",
+          "team": "Deportivo Alavés",
+          "assists": 5
+        },
+        {
           "name": "Moleiro",
           "team": "Villarreal CF",
           "assists": 5
@@ -3441,6 +3446,11 @@
         {
           "name": "Anthony Gordon",
           "team": "FC Barcelona",
+          "assists": 4
+        },
+        {
+          "name": "Bellingham",
+          "team": "Real Madrid",
           "assists": 4
         },
         {
@@ -3459,8 +3469,8 @@
           "assists": 4
         },
         {
-          "name": "Mariano Díaz",
-          "team": "Deportivo Alavés",
+          "name": "Álex Baena",
+          "team": "Atlético Madrid",
           "assists": 4
         },
         {
@@ -3471,11 +3481,6 @@
         {
           "name": "Ayoze Pérez",
           "team": "Villarreal CF",
-          "assists": 3
-        },
-        {
-          "name": "Bellingham",
-          "team": "Real Madrid",
           "assists": 3
         },
         {
@@ -3541,11 +3546,6 @@
         {
           "name": "Youssouf Fofana",
           "team": "Sevilla FC",
-          "assists": 3
-        },
-        {
-          "name": "Álex Baena",
-          "team": "Atlético Madrid",
           "assists": 3
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-11-28T18:13:23Z"
+      "updatedAt": "2026-11-29T00:01:52Z"
     }
   },
-  "updatedAt": "2026-11-28T18:13:23Z"
+  "updatedAt": "2026-11-29T00:01:52Z"
 }

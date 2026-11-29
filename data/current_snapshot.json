@@ -25,26 +25,6 @@
   ],
   "fixtures": [
     {
-      "id": 564759,
-      "date": "2026-11-28",
-      "time": "18:30",
-      "home": "Elche CF",
-      "away": "Atlético Madrid",
-      "referee": "Alejandro Quintero González",
-      "status": "IN_PLAY",
-      "matchday": 14
-    },
-    {
-      "id": 564762,
-      "date": "2026-11-28",
-      "time": "21:00",
-      "home": "Real Madrid",
-      "away": "Deportivo Alavés",
-      "referee": "César Soto Grado",
-      "status": "TIMED",
-      "matchday": 14
-    },
-    {
       "id": 564761,
       "date": "2026-11-29",
       "time": "14:00",
@@ -3807,6 +3787,16 @@
       "ht_away_goals": 0
     },
     {
+      "id": 564759,
+      "date": "2026-11-28",
+      "home": "Elche CF",
+      "away": "Atlético Madrid",
+      "home_goals": 2,
+      "away_goals": 3,
+      "ht_home_goals": 1,
+      "ht_away_goals": 3
+    },
+    {
       "id": 564767,
       "date": "2026-11-28",
       "home": "Málaga CF",
@@ -3825,8 +3815,18 @@
       "away_goals": 1,
       "ht_home_goals": 0,
       "ht_away_goals": 0
+    },
+    {
+      "id": 564762,
+      "date": "2026-11-28",
+      "home": "Real Madrid",
+      "away": "Deportivo Alavés",
+      "home_goals": 1,
+      "away_goals": 2,
+      "ht_home_goals": 0,
+      "ht_away_goals": 1
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-11-28T18:13:21Z"
+  "updatedAt": "2026-11-29T00:01:45Z"
 }
