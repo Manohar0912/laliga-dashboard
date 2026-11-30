@@ -25,26 +25,6 @@
   ],
   "fixtures": [
     {
-      "id": 564758,
-      "date": "2026-11-29",
-      "time": "18:30",
-      "home": "Celta Vigo",
-      "away": "Villarreal CF",
-      "referee": "Jon González Esteban",
-      "status": "IN_PLAY",
-      "matchday": 14
-    },
-    {
-      "id": 564764,
-      "date": "2026-11-29",
-      "time": "21:00",
-      "home": "Real Sociedad",
-      "away": "Sevilla FC",
-      "referee": "Carlos Muñiz Muñoz",
-      "status": "TIMED",
-      "matchday": 14
-    },
-    {
       "id": 564763,
       "date": "2026-11-30",
       "time": "21:00",
@@ -3767,7 +3747,7 @@
       "ht_away_goals": 0
     },
     {
-      "id": null,
+      "id": 564759,
       "date": "2026-11-28",
       "home": "Elche CF",
       "away": "Atlético Madrid",
@@ -3777,7 +3757,7 @@
       "ht_away_goals": 3
     },
     {
-      "id": null,
+      "id": 564767,
       "date": "2026-11-28",
       "home": "Málaga CF",
       "away": "Athletic Club",
@@ -3787,7 +3767,7 @@
       "ht_away_goals": 4
     },
     {
-      "id": null,
+      "id": 564760,
       "date": "2026-11-28",
       "home": "Real Betis",
       "away": "Rayo Vallecano",
@@ -3797,13 +3777,23 @@
       "ht_away_goals": 0
     },
     {
-      "id": null,
+      "id": 564762,
       "date": "2026-11-28",
       "home": "Real Madrid",
       "away": "Deportivo Alavés",
       "home_goals": 1,
       "away_goals": 2,
       "ht_home_goals": 0,
+      "ht_away_goals": 1
+    },
+    {
+      "id": 564758,
+      "date": "2026-11-29",
+      "home": "Celta Vigo",
+      "away": "Villarreal CF",
+      "home_goals": 1,
+      "away_goals": 2,
+      "ht_home_goals": 1,
       "ht_away_goals": 1
     },
     {
@@ -3814,6 +3804,16 @@
       "home_goals": 1,
       "away_goals": 5,
       "ht_home_goals": 1,
+      "ht_away_goals": 2
+    },
+    {
+      "id": 564764,
+      "date": "2026-11-29",
+      "home": "Real Sociedad",
+      "away": "Sevilla FC",
+      "home_goals": 2,
+      "away_goals": 4,
+      "ht_home_goals": 0,
       "ht_away_goals": 2
     },
     {
@@ -3828,5 +3828,5 @@
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-11-29T18:41:08Z"
+  "updatedAt": "2026-11-30T00:50:44Z"
 }

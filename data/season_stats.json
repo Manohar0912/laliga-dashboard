@@ -2737,11 +2737,27 @@
           "penalties": 0
         },
         {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal CF",
+          "matches": 14,
+          "goals": 5,
+          "assistsInScorerFeed": 1,
+          "penalties": 2
+        },
+        {
           "name": "Jude Bellingham",
           "team": "Real Madrid",
           "matches": 14,
           "goals": 5,
           "assistsInScorerFeed": 4,
+          "penalties": 0
+        },
+        {
+          "name": "Luka Sučić",
+          "team": "Real Sociedad",
+          "matches": 14,
+          "goals": 5,
+          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -2753,14 +2769,6 @@
           "penalties": 2
         },
         {
-          "name": "Georges Mikautadze",
-          "team": "Villarreal CF",
-          "matches": 14,
-          "goals": 4,
-          "assistsInScorerFeed": 1,
-          "penalties": 2
-        },
-        {
           "name": "Giuliano Simeone",
           "team": "Atlético Madrid",
           "matches": 14,
@@ -2769,17 +2777,17 @@
           "penalties": 0
         },
         {
-          "name": "Iván Romero",
-          "team": "Levante UD",
-          "matches": 14,
+          "name": "Isaac",
+          "team": "Sevilla FC",
+          "matches": 13,
           "goals": 4,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
-          "name": "Luka Sučić",
-          "team": "Real Sociedad",
-          "matches": 13,
+          "name": "Iván Romero",
+          "team": "Levante UD",
+          "matches": 14,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2795,7 +2803,7 @@
         {
           "name": "Orri Oskarsson",
           "team": "Real Sociedad",
-          "matches": 12,
+          "matches": 13,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2849,6 +2857,14 @@
           "penalties": 0
         },
         {
+          "name": "Félix Correia",
+          "team": "Sevilla FC",
+          "matches": 11,
+          "goals": 3,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
           "name": "Gabriel Jesus",
           "team": "FC Barcelona",
           "matches": 11,
@@ -2859,17 +2875,9 @@
         {
           "name": "Gonçalo Guedes",
           "team": "Real Sociedad",
-          "matches": 12,
+          "matches": 13,
           "goals": 3,
           "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
-          "name": "Isaac",
-          "team": "Sevilla FC",
-          "matches": 12,
-          "goals": 3,
-          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2915,9 +2923,9 @@
         {
           "name": "Mikel Oyarzabal",
           "team": "Real Sociedad",
-          "matches": 12,
+          "matches": 13,
           "goals": 3,
-          "assistsInScorerFeed": 2,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -3065,14 +3073,6 @@
           "penalties": 0
         },
         {
-          "name": "Félix Correia",
-          "team": "Sevilla FC",
-          "matches": 10,
-          "goals": 2,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
           "name": "Gerard Moreno",
           "team": "Villarreal CF",
           "matches": 12,
@@ -3115,7 +3115,7 @@
         {
           "name": "Kike Salas",
           "team": "Sevilla FC",
-          "matches": 11,
+          "matches": 12,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3185,6 +3185,14 @@
           "penalties": 0
         },
         {
+          "name": "Youssouf Fofana",
+          "team": "Sevilla FC",
+          "matches": 11,
+          "goals": 2,
+          "assistsInScorerFeed": 3,
+          "penalties": 0
+        },
+        {
           "name": "Ángel Pérez",
           "team": "Deportivo Alavés",
           "matches": 13,
@@ -3217,17 +3225,9 @@
           "penalties": 1
         },
         {
-          "name": "Carl Starfelt",
-          "team": "Celta Vigo",
-          "matches": 8,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
           "name": "Chidera Ejuke",
           "team": "Sevilla FC",
-          "matches": 13,
+          "matches": 14,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3259,7 +3259,7 @@
         {
           "name": "Jon Guridi",
           "team": "Sevilla FC",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -3283,7 +3283,7 @@
         {
           "name": "Lucas Stassin",
           "team": "Sevilla FC",
-          "matches": 8,
+          "matches": 9,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3363,9 +3363,9 @@
         {
           "name": "Peque",
           "team": "Sevilla FC",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 1,
           "penalties": 1
         },
         {
@@ -3466,6 +3466,11 @@
         {
           "name": "Julián Álvarez",
           "team": "Atlético Madrid",
+          "assists": 4
+        },
+        {
+          "name": "Oyarzabal",
+          "team": "Real Sociedad",
           "assists": 4
         },
         {
@@ -3689,11 +3694,6 @@
           "assists": 2
         },
         {
-          "name": "Oyarzabal",
-          "team": "Real Sociedad",
-          "assists": 2
-        },
-        {
           "name": "Pablo Martínez",
           "team": "Málaga CF",
           "assists": 2
@@ -3711,6 +3711,11 @@
         {
           "name": "Valverde",
           "team": "Real Madrid",
+          "assists": 2
+        },
+        {
+          "name": "Williot Swedberg",
+          "team": "Celta Vigo",
           "assists": 2
         },
         {
@@ -3739,16 +3744,6 @@
           "assists": 1
         },
         {
-          "name": "Antonio Blanco",
-          "team": "Deportivo Alavés",
-          "assists": 1
-        },
-        {
-          "name": "Aspas",
-          "team": "Celta Vigo",
-          "assists": 1
-        },
-        {
           "name": "Brugué",
           "team": "Levante UD",
           "assists": 1
@@ -3766,6 +3761,11 @@
         {
           "name": "Catena",
           "team": "CA Osasuna",
+          "assists": 1
+        },
+        {
+          "name": "Comesaña",
+          "team": "Villarreal CF",
           "assists": 1
         },
         {
@@ -3804,11 +3804,6 @@
           "assists": 1
         },
         {
-          "name": "Héctor Bellerín",
-          "team": "Real Betis",
-          "assists": 1
-        },
-        {
           "name": "Iker Luque",
           "team": "Racing Santander",
           "assists": 1
@@ -3819,11 +3814,6 @@
           "assists": 1
         },
         {
-          "name": "Johnny",
-          "team": "Atlético Madrid",
-          "assists": 1
-        },
-        {
           "name": "Jon Gorrotxategi",
           "team": "Real Sociedad",
           "assists": 1
@@ -3831,6 +3821,11 @@
         {
           "name": "Jon Martín",
           "team": "Real Sociedad",
+          "assists": 1
+        },
+        {
+          "name": "Juan Iglesias",
+          "team": "Sevilla FC",
           "assists": 1
         },
         {
@@ -3866,6 +3861,11 @@
         {
           "name": "Pablo Ramon",
           "team": "Racing Santander",
+          "assists": 1
+        },
+        {
+          "name": "Peque",
+          "team": "Sevilla FC",
           "assists": 1
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-11-29T18:41:12Z"
+      "updatedAt": "2026-11-30T00:50:50Z"
     }
   },
-  "updatedAt": "2026-11-29T18:41:12Z"
+  "updatedAt": "2026-11-30T00:50:50Z"
 }
