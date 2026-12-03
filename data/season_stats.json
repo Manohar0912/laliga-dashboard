@@ -2619,18 +2619,26 @@
         {
           "name": "Raphinha",
           "team": "FC Barcelona",
-          "matches": 13,
-          "goals": 18,
+          "matches": 14,
+          "goals": 19,
           "assistsInScorerFeed": 2,
-          "penalties": 3
+          "penalties": 4
         },
         {
           "name": "Kylian Mbappé",
           "team": "Real Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 14,
           "assistsInScorerFeed": 3,
           "penalties": 3
+        },
+        {
+          "name": "Lamine Yamal",
+          "team": "FC Barcelona",
+          "matches": 15,
+          "goals": 12,
+          "assistsInScorerFeed": 11,
+          "penalties": 1
         },
         {
           "name": "Yassir Zabiri",
@@ -2639,14 +2647,6 @@
           "goals": 12,
           "assistsInScorerFeed": 0,
           "penalties": 0
-        },
-        {
-          "name": "Lamine Yamal",
-          "team": "FC Barcelona",
-          "matches": 14,
-          "goals": 11,
-          "assistsInScorerFeed": 11,
-          "penalties": 1
         },
         {
           "name": "Ante Budimir",
@@ -2691,7 +2691,7 @@
         {
           "name": "Alejandro Grimaldo",
           "team": "Atlético Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 6,
           "assistsInScorerFeed": 2,
           "penalties": 4
@@ -2723,7 +2723,7 @@
         {
           "name": "Álex Baena",
           "team": "Atlético Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 6,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -2755,7 +2755,7 @@
         {
           "name": "Luka Sučić",
           "team": "Real Sociedad",
-          "matches": 14,
+          "matches": 15,
           "goals": 5,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2769,9 +2769,17 @@
           "penalties": 2
         },
         {
+          "name": "Arda Guler",
+          "team": "Real Madrid",
+          "matches": 15,
+          "goals": 4,
+          "assistsInScorerFeed": 6,
+          "penalties": 0
+        },
+        {
           "name": "Giuliano Simeone",
           "team": "Atlético Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 4,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2790,6 +2798,14 @@
           "matches": 14,
           "goals": 4,
           "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
+          "name": "Jonathan David",
+          "team": "Atlético Madrid",
+          "matches": 12,
+          "goals": 4,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2825,14 +2841,6 @@
           "penalties": 0
         },
         {
-          "name": "Arda Guler",
-          "team": "Real Madrid",
-          "matches": 14,
-          "goals": 3,
-          "assistsInScorerFeed": 4,
-          "penalties": 0
-        },
-        {
           "name": "Bartra",
           "team": "Real Betis",
           "matches": 14,
@@ -2843,7 +2851,7 @@
         {
           "name": "Carlos Espí",
           "team": "Real Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2867,7 +2875,7 @@
         {
           "name": "Gabriel Jesus",
           "team": "FC Barcelona",
-          "matches": 11,
+          "matches": 12,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2875,7 +2883,7 @@
         {
           "name": "Gonçalo Guedes",
           "team": "Real Sociedad",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2889,14 +2897,6 @@
           "penalties": 0
         },
         {
-          "name": "Jonathan David",
-          "team": "Atlético Madrid",
-          "matches": 11,
-          "goals": 3,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
           "name": "Jorge de Frutos",
           "team": "Rayo Vallecano",
           "matches": 12,
@@ -2907,7 +2907,7 @@
         {
           "name": "Kang-in Lee",
           "team": "Atlético Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2923,7 +2923,7 @@
         {
           "name": "Mikel Oyarzabal",
           "team": "Real Sociedad",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -2963,9 +2963,9 @@
         {
           "name": "Yan Diomandé",
           "team": "Real Madrid",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
-          "assistsInScorerFeed": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
@@ -3011,9 +3011,17 @@
         {
           "name": "Anthony Gordon",
           "team": "FC Barcelona",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 5,
+          "penalties": 0
+        },
+        {
+          "name": "Antonio Rüdiger",
+          "team": "Real Madrid",
+          "matches": 15,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3051,9 +3059,9 @@
         {
           "name": "Dani Olmo",
           "team": "FC Barcelona",
-          "matches": 11,
+          "matches": 12,
           "goals": 2,
-          "assistsInScorerFeed": 3,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -3099,15 +3107,15 @@
         {
           "name": "Julián Álvarez",
           "team": "Atlético Madrid",
-          "matches": 10,
+          "matches": 11,
           "goals": 2,
-          "assistsInScorerFeed": 4,
+          "assistsInScorerFeed": 5,
           "penalties": 0
         },
         {
           "name": "Karim Adeyemi",
           "team": "FC Barcelona",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3182,6 +3190,14 @@
           "matches": 7,
           "goals": 2,
           "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
+          "name": "Vinicius Junior",
+          "team": "Real Madrid",
+          "matches": 11,
+          "goals": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
@@ -3313,14 +3329,6 @@
           "penalties": 0
         },
         {
-          "name": "Marcos Fernández",
-          "team": "RCD Espanyol",
-          "matches": 13,
-          "goals": 1,
-          "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
           "name": "Mikel Rodríguez",
           "team": "Deportivo Alavés",
           "matches": 3,
@@ -3355,7 +3363,7 @@
         {
           "name": "Pedri",
           "team": "FC Barcelona",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -3393,14 +3401,6 @@
           "penalties": 0
         },
         {
-          "name": "Vinicius Junior",
-          "team": "Real Madrid",
-          "matches": 10,
-          "goals": 1,
-          "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
           "name": "Zakaria Eddahchouri",
           "team": "RC Deportivo",
           "matches": 8,
@@ -3424,6 +3424,11 @@
           "assists": 11
         },
         {
+          "name": "Güler",
+          "team": "Real Madrid",
+          "assists": 6
+        },
+        {
           "name": "Javi Hernández",
           "team": "RCD Espanyol",
           "assists": 6
@@ -3436,6 +3441,11 @@
         {
           "name": "Fermín",
           "team": "FC Barcelona",
+          "assists": 5
+        },
+        {
+          "name": "Julián Álvarez",
+          "team": "Atlético Madrid",
           "assists": 5
         },
         {
@@ -3454,18 +3464,13 @@
           "assists": 4
         },
         {
-          "name": "Güler",
-          "team": "Real Madrid",
+          "name": "Dani Olmo",
+          "team": "FC Barcelona",
           "assists": 4
         },
         {
           "name": "Iñigo Vicente",
           "team": "Racing Santander",
-          "assists": 4
-        },
-        {
-          "name": "Julián Álvarez",
-          "team": "Atlético Madrid",
           "assists": 4
         },
         {
@@ -3504,8 +3509,8 @@
           "assists": 3
         },
         {
-          "name": "Dani Olmo",
-          "team": "FC Barcelona",
+          "name": "Diomande",
+          "team": "Real Madrid",
           "assists": 3
         },
         {
@@ -3581,11 +3586,6 @@
         {
           "name": "De Frutos",
           "team": "Rayo Vallecano",
-          "assists": 2
-        },
-        {
-          "name": "Diomande",
-          "team": "Real Madrid",
           "assists": 2
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-11-30T23:22:36Z"
+      "updatedAt": "2026-12-03T13:50:59Z"
     }
   },
-  "updatedAt": "2026-11-30T23:22:36Z"
+  "updatedAt": "2026-12-03T13:50:59Z"
 }
