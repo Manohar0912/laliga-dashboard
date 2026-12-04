@@ -30,7 +30,7 @@
       "time": "21:00",
       "home": "Deportivo Alavés",
       "away": "RCD Espanyol",
-      "referee": "",
+      "referee": "Alejandro Hernández Hernández",
       "status": "TIMED",
       "matchday": 15
     },
@@ -275,16 +275,6 @@
       "matchday": 17
     },
     {
-      "id": 564789,
-      "date": "2026-12-20",
-      "time": "01:00",
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 17
-    },
-    {
       "id": 564795,
       "date": "2026-12-20",
       "time": "14:00",
@@ -310,6 +300,16 @@
       "time": "18:30",
       "home": "Deportivo Alavés",
       "away": "Elche CF",
+      "referee": "",
+      "status": "TIMED",
+      "matchday": 17
+    },
+    {
+      "id": 564789,
+      "date": "2026-12-20",
+      "time": "18:30",
+      "home": "Getafe CF",
+      "away": "Levante UD",
       "referee": "",
       "status": "TIMED",
       "matchday": 17
@@ -3828,5 +3828,5 @@
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-03T13:50:55Z"
+  "updatedAt": "2026-12-04T19:01:39Z"
 }

@@ -2707,7 +2707,7 @@
         {
           "name": "Lucas Boyé",
           "team": "Deportivo Alavés",
-          "matches": 13,
+          "matches": 14,
           "goals": 6,
           "assistsInScorerFeed": 1,
           "penalties": 1
@@ -2811,7 +2811,7 @@
         {
           "name": "Mariano Díaz",
           "team": "Deportivo Alavés",
-          "matches": 14,
+          "matches": 15,
           "goals": 4,
           "assistsInScorerFeed": 5,
           "penalties": 0
@@ -3211,7 +3211,7 @@
         {
           "name": "Ángel Pérez",
           "team": "Deportivo Alavés",
-          "matches": 13,
+          "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -3339,7 +3339,7 @@
         {
           "name": "Nahuel Tenaglia",
           "team": "Deportivo Alavés",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3355,7 +3355,7 @@
         {
           "name": "Pablo Ibáñez Tébar",
           "team": "Deportivo Alavés",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-03T13:50:59Z"
+      "updatedAt": "2026-12-04T19:01:42Z"
     }
   },
-  "updatedAt": "2026-12-03T13:50:59Z"
+  "updatedAt": "2026-12-04T19:01:42Z"
 }
