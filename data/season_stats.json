@@ -2643,7 +2643,7 @@
         {
           "name": "Yassir Zabiri",
           "team": "Racing Santander",
-          "matches": 14,
+          "matches": 15,
           "goals": 12,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2689,6 +2689,14 @@
           "penalties": 2
         },
         {
+          "name": "Pierre-Emerick Aubameyang",
+          "team": "RC Deportivo",
+          "matches": 12,
+          "goals": 7,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
           "name": "Sergio Camello",
           "team": "Rayo Vallecano",
           "matches": 14,
@@ -2713,14 +2721,6 @@
           "penalties": 1
         },
         {
-          "name": "Pierre-Emerick Aubameyang",
-          "team": "RC Deportivo",
-          "matches": 11,
-          "goals": 6,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
           "name": "Álex Baena",
           "team": "Atlético Madrid",
           "matches": 15,
@@ -2731,7 +2731,7 @@
         {
           "name": "Brugui",
           "team": "Levante UD",
-          "matches": 13,
+          "matches": 14,
           "goals": 5,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2739,7 +2739,7 @@
         {
           "name": "Georges Mikautadze",
           "team": "Villarreal CF",
-          "matches": 14,
+          "matches": 15,
           "goals": 5,
           "assistsInScorerFeed": 1,
           "penalties": 2
@@ -2755,7 +2755,7 @@
         {
           "name": "Luka Sučić",
           "team": "Real Sociedad",
-          "matches": 15,
+          "matches": 16,
           "goals": 5,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2795,7 +2795,7 @@
         {
           "name": "Iván Romero",
           "team": "Levante UD",
-          "matches": 14,
+          "matches": 15,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2804,6 +2804,14 @@
           "name": "Jonathan David",
           "team": "Atlético Madrid",
           "matches": 12,
+          "goals": 4,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Jorge de Frutos",
+          "team": "Rayo Vallecano",
+          "matches": 13,
           "goals": 4,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2819,7 +2827,7 @@
         {
           "name": "Orri Oskarsson",
           "team": "Real Sociedad",
-          "matches": 13,
+          "matches": 14,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2830,6 +2838,14 @@
           "matches": 14,
           "goals": 4,
           "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
+          "name": "Álvaro García",
+          "team": "Rayo Vallecano",
+          "matches": 14,
+          "goals": 4,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2847,6 +2863,14 @@
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
+        },
+        {
+          "name": "Canales",
+          "team": "Racing Santander",
+          "matches": 15,
+          "goals": 3,
+          "assistsInScorerFeed": 1,
+          "penalties": 1
         },
         {
           "name": "Carlos Espí",
@@ -2883,7 +2907,7 @@
         {
           "name": "Gonçalo Guedes",
           "team": "Real Sociedad",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2894,14 +2918,6 @@
           "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
-          "name": "Jorge de Frutos",
-          "team": "Rayo Vallecano",
-          "matches": 12,
-          "goals": 3,
-          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2923,7 +2939,7 @@
         {
           "name": "Mikel Oyarzabal",
           "team": "Real Sociedad",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -2947,7 +2963,7 @@
         {
           "name": "Pape Gueye",
           "team": "Villarreal CF",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -2969,19 +2985,11 @@
           "penalties": 0
         },
         {
-          "name": "Álvaro García",
-          "team": "Rayo Vallecano",
-          "matches": 13,
-          "goals": 3,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
           "name": "Adrián de la Fuente",
           "team": "Levante UD",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 1,
           "penalties": 0
         },
         {
@@ -2995,7 +3003,7 @@
         {
           "name": "Alberto Moleiro",
           "team": "Villarreal CF",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 5,
           "penalties": 0
@@ -3033,16 +3041,16 @@
           "penalties": 0
         },
         {
-          "name": "Canales",
-          "team": "Racing Santander",
-          "matches": 14,
-          "goals": 2,
-          "assistsInScorerFeed": 1,
-          "penalties": 1
-        },
-        {
           "name": "Carlos Dotor",
           "team": "Málaga CF",
+          "matches": 13,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
+          "name": "Carlos Romero",
+          "team": "Villarreal CF",
           "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 0,
@@ -3067,7 +3075,7 @@
         {
           "name": "Dani Requena",
           "team": "Levante UD",
-          "matches": 13,
+          "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3083,7 +3091,7 @@
         {
           "name": "Gerard Moreno",
           "team": "Villarreal CF",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -3121,6 +3129,14 @@
           "penalties": 0
         },
         {
+          "name": "Karl Etta Eyong",
+          "team": "Levante UD",
+          "matches": 10,
+          "goals": 2,
+          "assistsInScorerFeed": 1,
+          "penalties": 0
+        },
+        {
           "name": "Kike Salas",
           "team": "Sevilla FC",
           "matches": 12,
@@ -3131,7 +3147,7 @@
         {
           "name": "Mario Soriano",
           "team": "RC Deportivo",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3147,7 +3163,7 @@
         {
           "name": "Nicolas Pépé",
           "team": "Villarreal CF",
-          "matches": 11,
+          "matches": 12,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3155,7 +3171,7 @@
         {
           "name": "Nsongo Tonfack",
           "team": "RC Deportivo",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3179,7 +3195,7 @@
         {
           "name": "Tajon Buchanan",
           "team": "Villarreal CF",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3235,9 +3251,9 @@
         {
           "name": "Andrei Rațiu",
           "team": "Rayo Vallecano",
-          "matches": 11,
+          "matches": 12,
           "goals": 1,
-          "assistsInScorerFeed": 1,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -3267,7 +3283,7 @@
         {
           "name": "Enzo Bardeli",
           "team": "Levante UD",
-          "matches": 11,
+          "matches": 12,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3291,7 +3307,7 @@
         {
           "name": "Jon Olasagasti",
           "team": "Levante UD",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3307,7 +3323,7 @@
         {
           "name": "Luismi Cruz",
           "team": "RC Deportivo",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3353,22 +3369,6 @@
           "penalties": 0
         },
         {
-          "name": "Pablo Ibáñez Tébar",
-          "team": "Deportivo Alavés",
-          "matches": 15,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
-          "name": "Pedri",
-          "team": "FC Barcelona",
-          "matches": 15,
-          "goals": 1,
-          "assistsInScorerFeed": 4,
-          "penalties": 0
-        },
-        {
           "name": "Peque",
           "team": "Sevilla FC",
           "matches": 13,
@@ -3403,7 +3403,7 @@
         {
           "name": "Zakaria Eddahchouri",
           "team": "RC Deportivo",
-          "matches": 8,
+          "matches": 9,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3619,6 +3619,11 @@
           "assists": 2
         },
         {
+          "name": "Iker Luque",
+          "team": "Racing Santander",
+          "assists": 2
+        },
+        {
           "name": "Ilias Chakkour",
           "team": "Villarreal CF",
           "assists": 2
@@ -3699,6 +3704,11 @@
           "assists": 2
         },
         {
+          "name": "Ratiu",
+          "team": "Rayo Vallecano",
+          "assists": 2
+        },
+        {
           "name": "Robbie Ure",
           "team": "Sevilla FC",
           "assists": 2
@@ -3764,12 +3774,7 @@
           "assists": 1
         },
         {
-          "name": "Comesaña",
-          "team": "Villarreal CF",
-          "assists": 1
-        },
-        {
-          "name": "Dani Requena",
+          "name": "De la Fuente",
           "team": "Levante UD",
           "assists": 1
         },
@@ -3801,11 +3806,6 @@
         {
           "name": "Hector Fort",
           "team": "Real Sociedad",
-          "assists": 1
-        },
-        {
-          "name": "Iker Luque",
-          "team": "Racing Santander",
           "assists": 1
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-05T01:46:28Z"
+      "updatedAt": "2026-12-05T18:46:23Z"
     }
   },
-  "updatedAt": "2026-12-05T01:46:28Z"
+  "updatedAt": "2026-12-05T18:46:23Z"
 }
