@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-06T07:31:31.879859+00:00",
+  "updatedAt": "2026-12-06T17:08:47.705174+00:00",
   "season": 2026,
   "sources": {
     "epl": {
       "ok": true,
-      "matches": 367,
-      "freshEvents": 8,
+      "matches": 370,
+      "freshEvents": 11,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png"
     },
     "laliga": {
       "ok": true,
-      "matches": 373,
-      "freshEvents": 5,
+      "matches": 377,
+      "freshEvents": 9,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png"
     },
     "bundesliga": {
       "ok": true,
-      "matches": 295,
-      "freshEvents": 7,
+      "matches": 297,
+      "freshEvents": 9,
       "standings": 18,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/10.png"
     },
     "seriea": {
       "ok": true,
-      "matches": 374,
-      "freshEvents": 4,
+      "matches": 378,
+      "freshEvents": 8,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png"
     },
     "ligue1": {
       "ok": true,
-      "matches": 294,
-      "freshEvents": 6,
+      "matches": 297,
+      "freshEvents": 9,
       "standings": 18,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/9.png"
@@ -84,8 +84,8 @@
     },
     "facup": {
       "ok": true,
-      "matches": 56,
-      "freshEvents": 15,
+      "matches": 60,
+      "freshEvents": 19,
       "standings": 0,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/40.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/40.png"
