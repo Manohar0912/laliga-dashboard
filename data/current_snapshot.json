@@ -25,26 +25,6 @@
   ],
   "fixtures": [
     {
-      "id": 564776,
-      "date": "2026-12-05",
-      "time": "18:30",
-      "home": "Villarreal CF",
-      "away": "Real Sociedad",
-      "referee": "José Munuera Montero",
-      "status": "IN_PLAY",
-      "matchday": 15
-    },
-    {
-      "id": 564773,
-      "date": "2026-12-05",
-      "time": "21:00",
-      "home": "FC Barcelona",
-      "away": "Celta Vigo",
-      "referee": "José Sánchez Martínez",
-      "status": "TIMED",
-      "matchday": 15
-    },
-    {
       "id": 564768,
       "date": "2026-12-06",
       "time": "14:00",
@@ -305,103 +285,103 @@
       "matchday": 17
     },
     {
-      "id": 564804,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Celta Vigo",
-      "away": "RC Deportivo",
+      "id": 564807,
+      "date": "2027-01-02",
+      "time": "14:00",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
       "referee": "",
-      "status": "SCHEDULED",
+      "status": "TIMED",
       "matchday": 18
     },
     {
       "id": 564800,
-      "date": "2027-01-03",
-      "time": "01:00",
+      "date": "2027-01-02",
+      "time": "16:15",
       "home": "Levante UD",
       "away": "Valencia CF",
       "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564802,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Málaga CF",
-      "away": "Elche CF",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564805,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "RCD Espanyol",
-      "away": "FC Barcelona",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564801,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Racing Santander",
-      "away": "Athletic Club",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564807,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Rayo Vallecano",
-      "away": "Atlético Madrid",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564803,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Real Betis",
-      "away": "Deportivo Alavés",
-      "referee": "",
-      "status": "SCHEDULED",
-      "matchday": 18
-    },
-    {
-      "id": 564798,
-      "date": "2027-01-03",
-      "time": "01:00",
-      "home": "Real Madrid",
-      "away": "Getafe CF",
-      "referee": "",
-      "status": "SCHEDULED",
+      "status": "TIMED",
       "matchday": 18
     },
     {
       "id": 564799,
-      "date": "2027-01-03",
-      "time": "01:00",
+      "date": "2027-01-02",
+      "time": "18:30",
       "home": "Real Sociedad",
       "away": "CA Osasuna",
       "referee": "",
-      "status": "SCHEDULED",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564805,
+      "date": "2027-01-02",
+      "time": "21:00",
+      "home": "RCD Espanyol",
+      "away": "FC Barcelona",
+      "referee": "",
+      "status": "TIMED",
       "matchday": 18
     },
     {
       "id": 564806,
       "date": "2027-01-03",
-      "time": "01:00",
+      "time": "14:00",
       "home": "Villarreal CF",
       "away": "Sevilla FC",
       "referee": "",
-      "status": "SCHEDULED",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564798,
+      "date": "2027-01-03",
+      "time": "16:15",
+      "home": "Real Madrid",
+      "away": "Getafe CF",
+      "referee": "",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564802,
+      "date": "2027-01-03",
+      "time": "18:30",
+      "home": "Málaga CF",
+      "away": "Elche CF",
+      "referee": "",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564801,
+      "date": "2027-01-03",
+      "time": "18:30",
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "referee": "",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564804,
+      "date": "2027-01-03",
+      "time": "21:00",
+      "home": "Celta Vigo",
+      "away": "RC Deportivo",
+      "referee": "",
+      "status": "TIMED",
+      "matchday": 18
+    },
+    {
+      "id": 564803,
+      "date": "2027-01-04",
+      "time": "21:00",
+      "home": "Real Betis",
+      "away": "Deportivo Alavés",
+      "referee": "",
+      "status": "TIMED",
       "matchday": 18
     },
     {
@@ -3807,6 +3787,16 @@
       "ht_away_goals": 1
     },
     {
+      "id": 564773,
+      "date": "2026-12-05",
+      "home": "FC Barcelona",
+      "away": "Celta Vigo",
+      "home_goals": 4,
+      "away_goals": 1,
+      "ht_home_goals": 1,
+      "ht_away_goals": 0
+    },
+    {
       "id": 564772,
       "date": "2026-12-05",
       "home": "Racing Santander",
@@ -3825,8 +3815,18 @@
       "away_goals": 1,
       "ht_home_goals": 1,
       "ht_away_goals": 0
+    },
+    {
+      "id": 564776,
+      "date": "2026-12-05",
+      "home": "Villarreal CF",
+      "away": "Real Sociedad",
+      "home_goals": 3,
+      "away_goals": 1,
+      "ht_home_goals": 0,
+      "ht_away_goals": 0
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-05T18:46:20Z"
+  "updatedAt": "2026-12-06T00:56:54Z"
 }

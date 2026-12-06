@@ -2619,8 +2619,8 @@
         {
           "name": "Raphinha",
           "team": "FC Barcelona",
-          "matches": 14,
-          "goals": 19,
+          "matches": 15,
+          "goals": 21,
           "assistsInScorerFeed": 2,
           "penalties": 4
         },
@@ -2659,9 +2659,9 @@
         {
           "name": "Fermín López",
           "team": "FC Barcelona",
-          "matches": 13,
+          "matches": 14,
           "goals": 8,
-          "assistsInScorerFeed": 5,
+          "assistsInScorerFeed": 6,
           "penalties": 0
         },
         {
@@ -2721,6 +2721,22 @@
           "penalties": 1
         },
         {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal CF",
+          "matches": 15,
+          "goals": 6,
+          "assistsInScorerFeed": 1,
+          "penalties": 2
+        },
+        {
+          "name": "Luka Sučić",
+          "team": "Real Sociedad",
+          "matches": 16,
+          "goals": 6,
+          "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
           "name": "Álex Baena",
           "team": "Atlético Madrid",
           "matches": 15,
@@ -2737,27 +2753,11 @@
           "penalties": 0
         },
         {
-          "name": "Georges Mikautadze",
-          "team": "Villarreal CF",
-          "matches": 15,
-          "goals": 5,
-          "assistsInScorerFeed": 1,
-          "penalties": 2
-        },
-        {
           "name": "Jude Bellingham",
           "team": "Real Madrid",
           "matches": 14,
           "goals": 5,
           "assistsInScorerFeed": 4,
-          "penalties": 0
-        },
-        {
-          "name": "Luka Sučić",
-          "team": "Real Sociedad",
-          "matches": 16,
-          "goals": 5,
-          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -2857,6 +2857,14 @@
           "penalties": 0
         },
         {
+          "name": "Anthony Gordon",
+          "team": "FC Barcelona",
+          "matches": 16,
+          "goals": 3,
+          "assistsInScorerFeed": 5,
+          "penalties": 0
+        },
+        {
           "name": "Bartra",
           "team": "Real Betis",
           "matches": 14,
@@ -2883,7 +2891,7 @@
         {
           "name": "Ferran Jutglà",
           "team": "Celta Vigo",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2899,7 +2907,7 @@
         {
           "name": "Gabriel Jesus",
           "team": "FC Barcelona",
-          "matches": 12,
+          "matches": 13,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2941,7 +2949,7 @@
           "team": "Real Sociedad",
           "matches": 15,
           "goals": 3,
-          "assistsInScorerFeed": 4,
+          "assistsInScorerFeed": 5,
           "penalties": 0
         },
         {
@@ -2955,7 +2963,7 @@
         {
           "name": "Pablo Duran",
           "team": "Celta Vigo",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2965,7 +2973,7 @@
           "team": "Villarreal CF",
           "matches": 14,
           "goals": 3,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 1,
           "penalties": 1
         },
         {
@@ -3005,7 +3013,7 @@
           "team": "Villarreal CF",
           "matches": 15,
           "goals": 2,
-          "assistsInScorerFeed": 5,
+          "assistsInScorerFeed": 6,
           "penalties": 0
         },
         {
@@ -3017,19 +3025,19 @@
           "penalties": 0
         },
         {
-          "name": "Anthony Gordon",
-          "team": "FC Barcelona",
-          "matches": 15,
-          "goals": 2,
-          "assistsInScorerFeed": 5,
-          "penalties": 0
-        },
-        {
           "name": "Antonio Rüdiger",
           "team": "Real Madrid",
           "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
+          "name": "Ayoze Pérez",
+          "team": "Villarreal CF",
+          "matches": 15,
+          "goals": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
@@ -3067,7 +3075,7 @@
         {
           "name": "Dani Olmo",
           "team": "FC Barcelona",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -3123,9 +3131,9 @@
         {
           "name": "Karim Adeyemi",
           "team": "FC Barcelona",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
-          "assistsInScorerFeed": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
@@ -3291,7 +3299,7 @@
         {
           "name": "Iago Aspas",
           "team": "Celta Vigo",
-          "matches": 13,
+          "matches": 14,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3401,14 +3409,6 @@
           "penalties": 0
         },
         {
-          "name": "Zakaria Eddahchouri",
-          "team": "RC Deportivo",
-          "matches": 9,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
           "name": "Álex Calatrava",
           "team": "RCD Espanyol",
           "matches": 11,
@@ -3429,17 +3429,22 @@
           "assists": 7
         },
         {
+          "name": "Fermín",
+          "team": "FC Barcelona",
+          "assists": 6
+        },
+        {
           "name": "Güler",
           "team": "Real Madrid",
           "assists": 6
         },
         {
-          "name": "Anthony Gordon",
-          "team": "FC Barcelona",
-          "assists": 5
+          "name": "Moleiro",
+          "team": "Villarreal CF",
+          "assists": 6
         },
         {
-          "name": "Fermín",
+          "name": "Anthony Gordon",
           "team": "FC Barcelona",
           "assists": 5
         },
@@ -3454,8 +3459,8 @@
           "assists": 5
         },
         {
-          "name": "Moleiro",
-          "team": "Villarreal CF",
+          "name": "Oyarzabal",
+          "team": "Real Sociedad",
           "assists": 5
         },
         {
@@ -3471,11 +3476,6 @@
         {
           "name": "Iñigo Vicente",
           "team": "Racing Santander",
-          "assists": 4
-        },
-        {
-          "name": "Oyarzabal",
-          "team": "Real Sociedad",
           "assists": 4
         },
         {
@@ -3521,6 +3521,11 @@
         {
           "name": "Job Ochieng",
           "team": "Real Sociedad",
+          "assists": 3
+        },
+        {
+          "name": "Karim Adeyemi",
+          "team": "FC Barcelona",
           "assists": 3
         },
         {
@@ -3571,6 +3576,11 @@
         {
           "name": "Camello",
           "team": "Rayo Vallecano",
+          "assists": 2
+        },
+        {
+          "name": "Cancelo",
+          "team": "FC Barcelona",
           "assists": 2
         },
         {
@@ -3651,11 +3661,6 @@
         {
           "name": "Jorge Salinas",
           "team": "Racing Santander",
-          "assists": 2
-        },
-        {
-          "name": "Karim Adeyemi",
-          "team": "FC Barcelona",
           "assists": 2
         },
         {
@@ -3761,11 +3766,6 @@
         {
           "name": "Camavinga",
           "team": "Real Madrid",
-          "assists": 1
-        },
-        {
-          "name": "Cancelo",
-          "team": "FC Barcelona",
           "assists": 1
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-05T18:46:23Z"
+      "updatedAt": "2026-12-06T00:56:58Z"
     }
   },
-  "updatedAt": "2026-12-05T18:46:23Z"
+  "updatedAt": "2026-12-06T00:56:58Z"
 }
