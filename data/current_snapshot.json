@@ -25,33 +25,13 @@
   ],
   "fixtures": [
     {
-      "id": 564768,
-      "date": "2026-12-06",
-      "time": "14:00",
-      "home": "CA Osasuna",
-      "away": "Elche CF",
-      "referee": "",
-      "status": "TIMED",
-      "matchday": 15
-    },
-    {
-      "id": 564775,
-      "date": "2026-12-06",
-      "time": "16:15",
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "referee": "",
-      "status": "TIMED",
-      "matchday": 15
-    },
-    {
       "id": 564774,
       "date": "2026-12-06",
       "time": "18:30",
       "home": "Getafe CF",
       "away": "Valencia CF",
-      "referee": "",
-      "status": "TIMED",
+      "referee": "Manuel Orellana Cid",
+      "status": "IN_PLAY",
       "matchday": 15
     },
     {
@@ -60,7 +40,7 @@
       "time": "21:00",
       "home": "Atlético Madrid",
       "away": "Real Betis",
-      "referee": "",
+      "referee": "Adrián Cordero Vega",
       "status": "TIMED",
       "matchday": 15
     },
@@ -3825,8 +3805,28 @@
       "away_goals": 1,
       "ht_home_goals": 0,
       "ht_away_goals": 0
+    },
+    {
+      "id": 564775,
+      "date": "2026-12-06",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "home_goals": 1,
+      "away_goals": 1,
+      "ht_home_goals": 0,
+      "ht_away_goals": 0
+    },
+    {
+      "id": 564768,
+      "date": "2026-12-06",
+      "home": "CA Osasuna",
+      "away": "Elche CF",
+      "home_goals": 2,
+      "away_goals": 0,
+      "ht_home_goals": 1,
+      "ht_away_goals": 0
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-06T00:56:54Z"
+  "updatedAt": "2026-12-06T18:43:13Z"
 }
