@@ -2675,7 +2675,7 @@
         {
           "name": "Adrián",
           "team": "Málaga CF",
-          "matches": 10,
+          "matches": 11,
           "goals": 7,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2769,6 +2769,14 @@
           "penalties": 0
         },
         {
+          "name": "Isaac",
+          "team": "Sevilla FC",
+          "matches": 14,
+          "goals": 5,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
           "name": "Jonathan David",
           "team": "Atlético Madrid",
           "matches": 13,
@@ -2798,14 +2806,6 @@
           "matches": 16,
           "goals": 4,
           "assistsInScorerFeed": 6,
-          "penalties": 0
-        },
-        {
-          "name": "Isaac",
-          "team": "Sevilla FC",
-          "matches": 13,
-          "goals": 4,
-          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2907,9 +2907,9 @@
         {
           "name": "Félix Correia",
           "team": "Sevilla FC",
-          "matches": 11,
+          "matches": 12,
           "goals": 3,
-          "assistsInScorerFeed": 2,
+          "assistsInScorerFeed": 3,
           "penalties": 0
         },
         {
@@ -3001,9 +3001,25 @@
           "penalties": 0
         },
         {
+          "name": "Ruben Vargas",
+          "team": "Sevilla FC",
+          "matches": 9,
+          "goals": 3,
+          "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
           "name": "Yan Diomandé",
           "team": "Real Madrid",
           "matches": 16,
+          "goals": 3,
+          "assistsInScorerFeed": 3,
+          "penalties": 0
+        },
+        {
+          "name": "Youssouf Fofana",
+          "team": "Sevilla FC",
+          "matches": 12,
           "goals": 3,
           "assistsInScorerFeed": 3,
           "penalties": 0
@@ -3155,9 +3171,9 @@
         {
           "name": "Kike Salas",
           "team": "Sevilla FC",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 1,
           "penalties": 0
         },
         {
@@ -3217,6 +3233,14 @@
           "penalties": 2
         },
         {
+          "name": "Peque",
+          "team": "Sevilla FC",
+          "matches": 14,
+          "goals": 2,
+          "assistsInScorerFeed": 1,
+          "penalties": 1
+        },
+        {
           "name": "Roberto Navarro",
           "team": "Athletic Club",
           "matches": 15,
@@ -3265,27 +3289,11 @@
           "penalties": 0
         },
         {
-          "name": "Youssouf Fofana",
-          "team": "Sevilla FC",
-          "matches": 11,
-          "goals": 2,
-          "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
           "name": "Ángel Pérez",
           "team": "Deportivo Alavés",
           "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 4,
-          "penalties": 0
-        },
-        {
-          "name": "Ademola Lookman",
-          "team": "Atlético Madrid",
-          "matches": 12,
-          "goals": 1,
-          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3299,15 +3307,15 @@
         {
           "name": "Chidera Ejuke",
           "team": "Sevilla FC",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
           "name": "Chupete",
           "team": "Málaga CF",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -3383,14 +3391,6 @@
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
-        },
-        {
-          "name": "Peque",
-          "team": "Sevilla FC",
-          "matches": 13,
-          "goals": 1,
-          "assistsInScorerFeed": 1,
-          "penalties": 1
         },
         {
           "name": "Sergio Martínez",
@@ -3519,6 +3519,11 @@
           "assists": 3
         },
         {
+          "name": "Felix Correia",
+          "team": "Sevilla FC",
+          "assists": 3
+        },
+        {
           "name": "Fornals",
           "team": "Real Betis",
           "assists": 3
@@ -3599,6 +3604,11 @@
           "assists": 2
         },
         {
+          "name": "Chidera Ejuke",
+          "team": "Sevilla FC",
+          "assists": 2
+        },
+        {
           "name": "Cubarsí",
           "team": "FC Barcelona",
           "assists": 2
@@ -3621,11 +3631,6 @@
         {
           "name": "Deossa",
           "team": "Real Betis",
-          "assists": 2
-        },
-        {
-          "name": "Felix Correia",
-          "team": "Sevilla FC",
           "assists": 2
         },
         {
@@ -3684,6 +3689,11 @@
           "assists": 2
         },
         {
+          "name": "Juan Iglesias",
+          "team": "Sevilla FC",
+          "assists": 2
+        },
+        {
           "name": "Lee Kang-In",
           "team": "Atlético Madrid",
           "assists": 2
@@ -3691,6 +3701,11 @@
         {
           "name": "Lucas Cepeda",
           "team": "Elche CF",
+          "assists": 2
+        },
+        {
+          "name": "Lucas Stassin",
+          "team": "Sevilla FC",
           "assists": 2
         },
         {
@@ -3839,11 +3854,6 @@
           "assists": 1
         },
         {
-          "name": "Juan Iglesias",
-          "team": "Sevilla FC",
-          "assists": 1
-        },
-        {
           "name": "Koundé",
           "team": "FC Barcelona",
           "assists": 1
@@ -3854,18 +3864,8 @@
           "assists": 1
         },
         {
-          "name": "Lucas Stassin",
-          "team": "Sevilla FC",
-          "assists": 1
-        },
-        {
           "name": "Marcos Fernández",
           "team": "RCD Espanyol",
-          "assists": 1
-        },
-        {
-          "name": "Oriol Rey",
-          "team": "Levante UD",
           "assists": 1
         },
         {
@@ -3921,8 +3921,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-07T01:11:18Z"
+      "updatedAt": "2026-12-07T23:48:37Z"
     }
   },
-  "updatedAt": "2026-12-07T01:11:18Z"
+  "updatedAt": "2026-12-07T23:48:37Z"
 }
