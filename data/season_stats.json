@@ -2745,6 +2745,14 @@
           "penalties": 0
         },
         {
+          "name": "Álex Berenguer",
+          "team": "Athletic Club",
+          "matches": 15,
+          "goals": 6,
+          "assistsInScorerFeed": 6,
+          "penalties": 2
+        },
+        {
           "name": "Abdessamad Ezzalzouli",
           "team": "Real Betis",
           "matches": 12,
@@ -2791,14 +2799,6 @@
           "goals": 5,
           "assistsInScorerFeed": 4,
           "penalties": 0
-        },
-        {
-          "name": "Álex Berenguer",
-          "team": "Athletic Club",
-          "matches": 15,
-          "goals": 5,
-          "assistsInScorerFeed": 5,
-          "penalties": 2
         },
         {
           "name": "Arda Guler",
@@ -2941,7 +2941,7 @@
           "team": "Athletic Club",
           "matches": 15,
           "goals": 3,
-          "assistsInScorerFeed": 3,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -2971,9 +2971,17 @@
         {
           "name": "Nico Williams",
           "team": "Athletic Club",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Oihan Sancet",
+          "team": "Athletic Club",
+          "matches": 12,
+          "goals": 3,
+          "assistsInScorerFeed": 1,
           "penalties": 0
         },
         {
@@ -3070,6 +3078,14 @@
           "matches": 14,
           "goals": 2,
           "assistsInScorerFeed": 1,
+          "penalties": 0
+        },
+        {
+          "name": "Aymeric Laporte",
+          "team": "Athletic Club",
+          "matches": 14,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
           "penalties": 0
         },
         {
@@ -3217,14 +3233,6 @@
           "penalties": 0
         },
         {
-          "name": "Oihan Sancet",
-          "team": "Athletic Club",
-          "matches": 11,
-          "goals": 2,
-          "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
           "name": "Pepelu",
           "team": "Valencia CF",
           "matches": 15,
@@ -3345,14 +3353,6 @@
           "penalties": 1
         },
         {
-          "name": "Jon Olasagasti",
-          "team": "Levante UD",
-          "matches": 15,
-          "goals": 1,
-          "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
           "name": "Kike Barja",
           "team": "CA Osasuna",
           "matches": 14,
@@ -3454,6 +3454,11 @@
           "assists": 5
         },
         {
+          "name": "Berenguer",
+          "team": "Athletic Club",
+          "assists": 5
+        },
+        {
           "name": "Javi Guerra",
           "team": "Valencia CF",
           "assists": 5
@@ -3474,11 +3479,6 @@
           "assists": 4
         },
         {
-          "name": "Berenguer",
-          "team": "Athletic Club",
-          "assists": 4
-        },
-        {
           "name": "Dani Olmo",
           "team": "FC Barcelona",
           "assists": 4
@@ -3491,6 +3491,11 @@
         {
           "name": "Pedri",
           "team": "FC Barcelona",
+          "assists": 4
+        },
+        {
+          "name": "Williams",
+          "team": "Athletic Club",
           "assists": 4
         },
         {
@@ -3571,11 +3576,6 @@
         {
           "name": "Vinicius Junior",
           "team": "Real Madrid",
-          "assists": 3
-        },
-        {
-          "name": "Williams",
-          "team": "Athletic Club",
           "assists": 3
         },
         {
@@ -3869,6 +3869,11 @@
           "assists": 1
         },
         {
+          "name": "O. Sancet",
+          "team": "Athletic Club",
+          "assists": 1
+        },
+        {
           "name": "Pablo Ramon",
           "team": "Racing Santander",
           "assists": 1
@@ -3894,11 +3899,6 @@
           "assists": 1
         },
         {
-          "name": "Sergi Cardona",
-          "team": "Villarreal CF",
-          "assists": 1
-        },
-        {
           "name": "Sergio Gómez",
           "team": "Real Sociedad",
           "assists": 1
@@ -3921,8 +3921,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-07T23:48:37Z"
+      "updatedAt": "2026-12-10T00:52:26Z"
     }
   },
-  "updatedAt": "2026-12-07T23:48:37Z"
+  "updatedAt": "2026-12-10T00:52:26Z"
 }
