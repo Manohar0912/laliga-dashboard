@@ -30,7 +30,7 @@
       "time": "21:00",
       "home": "Elche CF",
       "away": "Sevilla FC",
-      "referee": "",
+      "referee": "Jon González Esteban",
       "status": "TIMED",
       "matchday": 16
     },
@@ -3828,5 +3828,5 @@
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-10T00:52:24Z"
+  "updatedAt": "2026-12-12T03:20:24Z"
 }
