@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T07:53:23.964399+00:00",
+  "updatedAt": "2026-12-15T05:06:31.905747+00:00",
   "season": 2026,
   "sources": {
     "epl": {
       "ok": true,
-      "matches": 369,
-      "freshEvents": 9,
+      "matches": 370,
+      "freshEvents": 10,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png"
     },
     "laliga": {
       "ok": true,
-      "matches": 368,
+      "matches": 369,
       "freshEvents": 9,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
@@ -20,7 +20,7 @@
     },
     "bundesliga": {
       "ok": true,
-      "matches": 297,
+      "matches": 298,
       "freshEvents": 9,
       "standings": 18,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
@@ -28,8 +28,8 @@
     },
     "seriea": {
       "ok": true,
-      "matches": 368,
-      "freshEvents": 8,
+      "matches": 370,
+      "freshEvents": 9,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png"
@@ -37,7 +37,7 @@
     "ligue1": {
       "ok": true,
       "matches": 297,
-      "freshEvents": 9,
+      "freshEvents": 8,
       "standings": 18,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/9.png"
