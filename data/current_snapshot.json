@@ -25,16 +25,6 @@
   ],
   "fixtures": [
     {
-      "id": 564778,
-      "date": "2026-12-14",
-      "time": "21:00",
-      "home": "RCD Espanyol",
-      "away": "Celta Vigo",
-      "referee": "",
-      "status": "TIMED",
-      "matchday": 16
-    },
-    {
       "id": 564797,
       "date": "2026-12-19",
       "time": "14:00",
@@ -3825,8 +3815,18 @@
       "away_goals": 0,
       "ht_home_goals": 1,
       "ht_away_goals": 0
+    },
+    {
+      "id": 564778,
+      "date": "2026-12-14",
+      "home": "RCD Espanyol",
+      "away": "Celta Vigo",
+      "home_goals": 1,
+      "away_goals": 1,
+      "ht_home_goals": 1,
+      "ht_away_goals": 0
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-14T01:53:03Z"
+  "updatedAt": "2026-12-15T07:37:45Z"
 }

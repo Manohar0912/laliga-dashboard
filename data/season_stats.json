@@ -2675,9 +2675,9 @@
         {
           "name": "Roberto Fernández",
           "team": "RCD Espanyol",
-          "matches": 15,
+          "matches": 16,
           "goals": 8,
-          "assistsInScorerFeed": 0,
+          "assistsInScorerFeed": 1,
           "penalties": 0
         },
         {
@@ -2947,7 +2947,7 @@
         {
           "name": "Ferran Jutglà",
           "team": "Celta Vigo",
-          "matches": 15,
+          "matches": 16,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3035,7 +3035,7 @@
         {
           "name": "Pablo Duran",
           "team": "Celta Vigo",
-          "matches": 14,
+          "matches": 15,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3225,6 +3225,14 @@
           "penalties": 0
         },
         {
+          "name": "Ilaix Moriba",
+          "team": "Celta Vigo",
+          "matches": 16,
+          "goals": 2,
+          "assistsInScorerFeed": 0,
+          "penalties": 0
+        },
+        {
           "name": "Julián Álvarez",
           "team": "Atlético Madrid",
           "matches": 12,
@@ -3345,14 +3353,6 @@
           "penalties": 1
         },
         {
-          "name": "Iago Aspas",
-          "team": "Celta Vigo",
-          "matches": 14,
-          "goals": 1,
-          "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
           "name": "Jon Guridi",
           "team": "Sevilla FC",
           "matches": 14,
@@ -3403,7 +3403,7 @@
         {
           "name": "Tyrhys Dolan",
           "team": "RCD Espanyol",
-          "matches": 15,
+          "matches": 16,
           "goals": 1,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3581,6 +3581,11 @@
         {
           "name": "Vinicius Junior",
           "team": "Real Madrid",
+          "assists": 3
+        },
+        {
+          "name": "Williot Swedberg",
+          "team": "Celta Vigo",
           "assists": 3
         },
         {
@@ -3779,11 +3784,6 @@
           "assists": 2
         },
         {
-          "name": "Williot Swedberg",
-          "team": "Celta Vigo",
-          "assists": 2
-        },
-        {
           "name": "Xavi Espart",
           "team": "FC Barcelona",
           "assists": 2
@@ -3921,8 +3921,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-14T01:53:08Z"
+      "updatedAt": "2026-12-15T07:37:50Z"
     }
   },
-  "updatedAt": "2026-12-14T01:53:08Z"
+  "updatedAt": "2026-12-15T07:37:50Z"
 }
