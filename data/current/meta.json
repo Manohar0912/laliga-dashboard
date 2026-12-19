@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:47:07.806689+00:00",
+  "updatedAt": "2026-12-19T02:10:00.334392+00:00",
   "season": 2026,
   "sources": {
     "epl": {
@@ -69,7 +69,7 @@
     "copa": {
       "ok": true,
       "matches": 120,
-      "freshEvents": 16,
+      "freshEvents": 11,
       "standings": 0,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/80.png"
@@ -77,7 +77,7 @@
     "eflcup": {
       "ok": true,
       "matches": 17,
-      "freshEvents": 4,
+      "freshEvents": 3,
       "standings": 0,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/41.png"
