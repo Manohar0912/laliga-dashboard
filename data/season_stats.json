@@ -2620,8 +2620,8 @@
           "name": "Raphinha",
           "team": "FC Barcelona",
           "matches": 17,
-          "goals": 22,
-          "assistsInScorerFeed": 3,
+          "goals": 24,
+          "assistsInScorerFeed": 4,
           "penalties": 5
         },
         {
@@ -3241,6 +3241,14 @@
           "penalties": 0
         },
         {
+          "name": "João Cancelo",
+          "team": "FC Barcelona",
+          "matches": 18,
+          "goals": 2,
+          "assistsInScorerFeed": 3,
+          "penalties": 0
+        },
+        {
           "name": "Julián Álvarez",
           "team": "Atlético Madrid",
           "matches": 12,
@@ -3351,14 +3359,6 @@
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 1
-        },
-        {
-          "name": "Chidera Ejuke",
-          "team": "Sevilla FC",
-          "matches": 17,
-          "goals": 1,
-          "assistsInScorerFeed": 3,
-          "penalties": 0
         },
         {
           "name": "Jon Guridi",
@@ -3484,6 +3484,11 @@
           "assists": 5
         },
         {
+          "name": "Raphinha",
+          "team": "FC Barcelona",
+          "assists": 5
+        },
+        {
           "name": "Ángel Pérez",
           "team": "Deportivo Alavés",
           "assists": 5
@@ -3500,11 +3505,6 @@
         },
         {
           "name": "Pedri",
-          "team": "FC Barcelona",
-          "assists": 4
-        },
-        {
-          "name": "Raphinha",
           "team": "FC Barcelona",
           "assists": 4
         },
@@ -3759,6 +3759,11 @@
           "assists": 2
         },
         {
+          "name": "Nicolas Pepe",
+          "team": "Villarreal CF",
+          "assists": 2
+        },
+        {
           "name": "Pablo Martínez",
           "team": "Málaga CF",
           "assists": 2
@@ -3779,8 +3784,18 @@
           "assists": 2
         },
         {
+          "name": "Rodrigo",
+          "team": "FC Barcelona",
+          "assists": 2
+        },
+        {
           "name": "Roy Revivo",
           "team": "Elche CF",
+          "assists": 2
+        },
+        {
+          "name": "Sergi Cardona",
+          "team": "Villarreal CF",
           "assists": 2
         },
         {
@@ -3806,11 +3821,6 @@
         {
           "name": "Andrés García",
           "team": "Getafe CF",
-          "assists": 1
-        },
-        {
-          "name": "Antony",
-          "team": "Real Betis",
           "assists": 1
         },
         {
@@ -3889,11 +3899,6 @@
           "assists": 1
         },
         {
-          "name": "Rodrigo",
-          "team": "FC Barcelona",
-          "assists": 1
-        },
-        {
           "name": "Sergio Gómez",
           "team": "Real Sociedad",
           "assists": 1
@@ -3904,11 +3909,6 @@
           "assists": 1
         },
         {
-          "name": "Trent Alexander-Arnold",
-          "team": "Real Madrid",
-          "assists": 1
-        },
-        {
           "name": "Valentin Rosier",
           "team": "CA Osasuna",
           "assists": 1
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-19T19:17:59Z"
+      "updatedAt": "2026-12-19T22:32:24Z"
     }
   },
-  "updatedAt": "2026-12-19T19:17:59Z"
+  "updatedAt": "2026-12-19T22:32:24Z"
 }
