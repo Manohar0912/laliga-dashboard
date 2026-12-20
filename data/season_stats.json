@@ -2628,9 +2628,9 @@
           "name": "Kylian Mbappé",
           "team": "Real Madrid",
           "matches": 18,
-          "goals": 15,
-          "assistsInScorerFeed": 3,
-          "penalties": 4
+          "goals": 17,
+          "assistsInScorerFeed": 4,
+          "penalties": 5
         },
         {
           "name": "Yassir Zabiri",
@@ -2737,6 +2737,14 @@
           "penalties": 1
         },
         {
+          "name": "Jude Bellingham",
+          "team": "Real Madrid",
+          "matches": 17,
+          "goals": 6,
+          "assistsInScorerFeed": 6,
+          "penalties": 0
+        },
+        {
           "name": "Luka Sučić",
           "team": "Real Sociedad",
           "matches": 18,
@@ -2773,7 +2781,7 @@
           "team": "Real Madrid",
           "matches": 18,
           "goals": 5,
-          "assistsInScorerFeed": 7,
+          "assistsInScorerFeed": 8,
           "penalties": 0
         },
         {
@@ -2822,14 +2830,6 @@
           "matches": 15,
           "goals": 5,
           "assistsInScorerFeed": 2,
-          "penalties": 0
-        },
-        {
-          "name": "Jude Bellingham",
-          "team": "Real Madrid",
-          "matches": 17,
-          "goals": 5,
-          "assistsInScorerFeed": 6,
           "penalties": 0
         },
         {
@@ -3426,7 +3426,7 @@
         {
           "name": "Güler",
           "team": "Real Madrid",
-          "assists": 7
+          "assists": 8
         },
         {
           "name": "Javi Hernández",
@@ -3509,6 +3509,11 @@
           "assists": 4
         },
         {
+          "name": "Mbappé",
+          "team": "Real Madrid",
+          "assists": 4
+        },
+        {
           "name": "Pedri",
           "team": "FC Barcelona",
           "assists": 4
@@ -3566,11 +3571,6 @@
         {
           "name": "Job Ochieng",
           "team": "Real Sociedad",
-          "assists": 3
-        },
-        {
-          "name": "Mbappé",
-          "team": "Real Madrid",
           "assists": 3
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-20T19:36:46Z"
+      "updatedAt": "2026-12-20T22:50:23Z"
     }
   },
-  "updatedAt": "2026-12-20T19:36:46Z"
+  "updatedAt": "2026-12-20T22:50:23Z"
 }
