@@ -2627,7 +2627,7 @@
         {
           "name": "Kylian Mbappé",
           "team": "Real Madrid",
-          "matches": 17,
+          "matches": 18,
           "goals": 15,
           "assistsInScorerFeed": 3,
           "penalties": 4
@@ -2699,15 +2699,15 @@
         {
           "name": "Lucas Boyé",
           "team": "Deportivo Alavés",
-          "matches": 15,
-          "goals": 7,
+          "matches": 16,
+          "goals": 8,
           "assistsInScorerFeed": 1,
           "penalties": 2
         },
         {
           "name": "Pierre-Emerick Aubameyang",
           "team": "RC Deportivo",
-          "matches": 13,
+          "matches": 14,
           "goals": 7,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2731,7 +2731,7 @@
         {
           "name": "Fer Niño",
           "team": "Elche CF",
-          "matches": 16,
+          "matches": 17,
           "goals": 6,
           "assistsInScorerFeed": 0,
           "penalties": 1
@@ -2743,6 +2743,14 @@
           "goals": 6,
           "assistsInScorerFeed": 0,
           "penalties": 0
+        },
+        {
+          "name": "Toni Martínez",
+          "team": "Deportivo Alavés",
+          "matches": 16,
+          "goals": 6,
+          "assistsInScorerFeed": 0,
+          "penalties": 3
         },
         {
           "name": "Álex Berenguer",
@@ -2763,7 +2771,7 @@
         {
           "name": "Arda Guler",
           "team": "Real Madrid",
-          "matches": 17,
+          "matches": 18,
           "goals": 5,
           "assistsInScorerFeed": 7,
           "penalties": 0
@@ -2771,7 +2779,7 @@
         {
           "name": "Brugui",
           "team": "Levante UD",
-          "matches": 15,
+          "matches": 16,
           "goals": 5,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2805,7 +2813,7 @@
           "team": "Atlético Madrid",
           "matches": 15,
           "goals": 5,
-          "assistsInScorerFeed": 3,
+          "assistsInScorerFeed": 4,
           "penalties": 0
         },
         {
@@ -2819,23 +2827,15 @@
         {
           "name": "Jude Bellingham",
           "team": "Real Madrid",
-          "matches": 16,
+          "matches": 17,
           "goals": 5,
           "assistsInScorerFeed": 6,
           "penalties": 0
         },
         {
-          "name": "Toni Martínez",
-          "team": "Deportivo Alavés",
-          "matches": 15,
-          "goals": 5,
-          "assistsInScorerFeed": 0,
-          "penalties": 3
-        },
-        {
           "name": "Carlos Espí",
           "team": "Real Madrid",
-          "matches": 17,
+          "matches": 18,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2851,7 +2851,7 @@
         {
           "name": "Iván Romero",
           "team": "Levante UD",
-          "matches": 16,
+          "matches": 17,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2859,7 +2859,7 @@
         {
           "name": "Mariano Díaz",
           "team": "Deportivo Alavés",
-          "matches": 16,
+          "matches": 17,
           "goals": 4,
           "assistsInScorerFeed": 5,
           "penalties": 0
@@ -2961,6 +2961,14 @@
           "penalties": 0
         },
         {
+          "name": "Enes Ünal",
+          "team": "Getafe CF",
+          "matches": 16,
+          "goals": 3,
+          "assistsInScorerFeed": 1,
+          "penalties": 1
+        },
+        {
           "name": "Ferran Jutglà",
           "team": "Celta Vigo",
           "matches": 17,
@@ -3011,7 +3019,7 @@
         {
           "name": "Martin Satriano",
           "team": "Getafe CF",
-          "matches": 16,
+          "matches": 17,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3035,7 +3043,7 @@
         {
           "name": "Nsongo Tonfack",
           "team": "RC Deportivo",
-          "matches": 16,
+          "matches": 17,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3059,7 +3067,7 @@
         {
           "name": "Petar Ratkov",
           "team": "Levante UD",
-          "matches": 12,
+          "matches": 13,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3083,7 +3091,7 @@
         {
           "name": "Vinicius Junior",
           "team": "Real Madrid",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 3,
           "penalties": 0
@@ -3091,7 +3099,7 @@
         {
           "name": "Yan Diomandé",
           "team": "Real Madrid",
-          "matches": 17,
+          "matches": 18,
           "goals": 3,
           "assistsInScorerFeed": 3,
           "penalties": 0
@@ -3115,7 +3123,7 @@
         {
           "name": "Adrián de la Fuente",
           "team": "Levante UD",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3155,7 +3163,7 @@
         {
           "name": "Antonio Rüdiger",
           "team": "Real Madrid",
-          "matches": 17,
+          "matches": 18,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3179,7 +3187,7 @@
         {
           "name": "Buba",
           "team": "Elche CF",
-          "matches": 14,
+          "matches": 15,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3217,14 +3225,6 @@
           "penalties": 0
         },
         {
-          "name": "Enes Ünal",
-          "team": "Getafe CF",
-          "matches": 15,
-          "goals": 2,
-          "assistsInScorerFeed": 1,
-          "penalties": 0
-        },
-        {
           "name": "Gerard Moreno",
           "team": "Villarreal CF",
           "matches": 15,
@@ -3235,7 +3235,7 @@
         {
           "name": "Germán Valera",
           "team": "Elche CF",
-          "matches": 16,
+          "matches": 17,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3267,7 +3267,7 @@
         {
           "name": "Karl Etta Eyong",
           "team": "Levante UD",
-          "matches": 11,
+          "matches": 12,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3291,7 +3291,7 @@
         {
           "name": "Mario Soriano",
           "team": "RC Deportivo",
-          "matches": 16,
+          "matches": 17,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3355,9 +3355,9 @@
         {
           "name": "Ángel Pérez",
           "team": "Deportivo Alavés",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
-          "assistsInScorerFeed": 5,
+          "assistsInScorerFeed": 6,
           "penalties": 0
         },
         {
@@ -3379,7 +3379,7 @@
         {
           "name": "Marc Aguado",
           "team": "Elche CF",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3395,7 +3395,7 @@
         {
           "name": "Nahuel Tenaglia",
           "team": "Deportivo Alavés",
-          "matches": 16,
+          "matches": 17,
           "goals": 1,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3454,6 +3454,11 @@
           "assists": 6
         },
         {
+          "name": "Ángel Pérez",
+          "team": "Deportivo Alavés",
+          "assists": 6
+        },
+        {
           "name": "Anthony Gordon",
           "team": "FC Barcelona",
           "assists": 5
@@ -3489,13 +3494,13 @@
           "assists": 5
         },
         {
-          "name": "Ángel Pérez",
-          "team": "Deportivo Alavés",
-          "assists": 5
-        },
-        {
           "name": "Dani Olmo",
           "team": "FC Barcelona",
+          "assists": 4
+        },
+        {
+          "name": "Jonathan David",
+          "team": "Atlético Madrid",
           "assists": 4
         },
         {
@@ -3561,11 +3566,6 @@
         {
           "name": "Job Ochieng",
           "team": "Real Sociedad",
-          "assists": 3
-        },
-        {
-          "name": "Jonathan David",
-          "team": "Atlético Madrid",
           "assists": 3
         },
         {
@@ -3839,6 +3839,11 @@
           "assists": 1
         },
         {
+          "name": "Cristian Romero",
+          "team": "Atlético Madrid",
+          "assists": 1
+        },
+        {
           "name": "Enzo Bardeli",
           "team": "Levante UD",
           "assists": 1
@@ -3851,11 +3856,6 @@
         {
           "name": "Jon Gorrotxategi",
           "team": "Real Sociedad",
-          "assists": 1
-        },
-        {
-          "name": "Lorenzo Amatucci",
-          "team": "RC Deportivo",
           "assists": 1
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-20T15:40:55Z"
+      "updatedAt": "2026-12-20T19:36:46Z"
     }
   },
-  "updatedAt": "2026-12-20T15:40:55Z"
+  "updatedAt": "2026-12-20T19:36:46Z"
 }
