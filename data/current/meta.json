@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:23:26.711891+00:00",
+  "updatedAt": "2026-12-21T02:04:24.375897+00:00",
   "season": 2026,
   "sources": {
     "epl": {
@@ -12,7 +12,7 @@
     },
     "laliga": {
       "ok": true,
-      "matches": 378,
+      "matches": 368,
       "freshEvents": 9,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
@@ -28,7 +28,7 @@
     },
     "seriea": {
       "ok": true,
-      "matches": 380,
+      "matches": 370,
       "freshEvents": 10,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
