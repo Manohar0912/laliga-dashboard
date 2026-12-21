@@ -30,7 +30,7 @@
       "time": "21:00",
       "home": "Athletic Club",
       "away": "Real Betis",
-      "referee": "",
+      "referee": "Jesús Gil Manzano",
       "status": "TIMED",
       "matchday": 17
     },
@@ -3828,5 +3828,5 @@
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-20T22:50:20Z"
+  "updatedAt": "2026-12-21T19:48:38Z"
 }

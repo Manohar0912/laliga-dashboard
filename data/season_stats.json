@@ -2763,7 +2763,7 @@
         {
           "name": "Álex Berenguer",
           "team": "Athletic Club",
-          "matches": 16,
+          "matches": 17,
           "goals": 6,
           "assistsInScorerFeed": 6,
           "penalties": 2
@@ -2771,7 +2771,7 @@
         {
           "name": "Abdessamad Ezzalzouli",
           "team": "Real Betis",
-          "matches": 13,
+          "matches": 14,
           "goals": 5,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2843,7 +2843,7 @@
         {
           "name": "Isco",
           "team": "Real Betis",
-          "matches": 16,
+          "matches": 17,
           "goals": 4,
           "assistsInScorerFeed": 2,
           "penalties": 1
@@ -2931,7 +2931,7 @@
         {
           "name": "Bartra",
           "team": "Real Betis",
-          "matches": 16,
+          "matches": 17,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2955,7 +2955,7 @@
         {
           "name": "Cucho Hernández",
           "team": "Real Betis",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2995,7 +2995,7 @@
         {
           "name": "Iñaki Williams",
           "team": "Athletic Club",
-          "matches": 16,
+          "matches": 17,
           "goals": 3,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -3027,7 +3027,7 @@
         {
           "name": "Nico Williams",
           "team": "Athletic Club",
-          "matches": 15,
+          "matches": 16,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3051,7 +3051,7 @@
         {
           "name": "Oihan Sancet",
           "team": "Athletic Club",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3075,7 +3075,7 @@
         {
           "name": "Rodrigo Riquelme",
           "team": "Real Betis",
-          "matches": 16,
+          "matches": 17,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3139,7 +3139,7 @@
         {
           "name": "Aitor Paredes Casamichana",
           "team": "Athletic Club",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3171,7 +3171,7 @@
         {
           "name": "Aymeric Laporte",
           "team": "Athletic Club",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3331,7 +3331,7 @@
         {
           "name": "Roberto Navarro",
           "team": "Athletic Club",
-          "matches": 16,
+          "matches": 17,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3347,7 +3347,7 @@
         {
           "name": "Troy Parrott",
           "team": "Real Betis",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-20T22:50:23Z"
+      "updatedAt": "2026-12-21T19:48:42Z"
     }
   },
-  "updatedAt": "2026-12-20T22:50:23Z"
+  "updatedAt": "2026-12-21T19:48:42Z"
 }
