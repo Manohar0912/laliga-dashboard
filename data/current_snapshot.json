@@ -25,16 +25,6 @@
   ],
   "fixtures": [
     {
-      "id": 564788,
-      "date": "2026-12-21",
-      "time": "21:00",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "referee": "Jesús Gil Manzano",
-      "status": "TIMED",
-      "matchday": 17
-    },
-    {
       "id": 564807,
       "date": "2027-01-02",
       "time": "14:00",
@@ -3825,8 +3815,18 @@
       "away_goals": 2,
       "ht_home_goals": 1,
       "ht_away_goals": 1
+    },
+    {
+      "id": 564788,
+      "date": "2026-12-21",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "home_goals": 2,
+      "away_goals": 1,
+      "ht_home_goals": 0,
+      "ht_away_goals": 1
     }
   ],
   "source": "football-data.org v4 / competitions/PD/matches",
-  "updatedAt": "2026-12-21T19:48:38Z"
+  "updatedAt": "2026-12-22T02:07:19Z"
 }
