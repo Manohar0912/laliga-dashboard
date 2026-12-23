@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T02:19:55.702137+00:00",
+  "updatedAt": "2026-12-23T09:58:42.763360+00:00",
   "season": 2026,
   "sources": {
     "epl": {
       "ok": true,
-      "matches": 370,
-      "freshEvents": 5,
+      "matches": 377,
+      "freshEvents": 12,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png"
@@ -36,8 +36,8 @@
     },
     "ligue1": {
       "ok": true,
-      "matches": 297,
-      "freshEvents": 3,
+      "matches": 302,
+      "freshEvents": 5,
       "standings": 18,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/9.png"
@@ -84,8 +84,8 @@
     },
     "facup": {
       "ok": true,
-      "matches": 61,
-      "freshEvents": 1,
+      "matches": 65,
+      "freshEvents": 4,
       "standings": 0,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/40.png",
       "darkLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/40.png"
