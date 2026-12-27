@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T20:53:46.344989+00:00",
+  "updatedAt": "2026-12-27T00:48:06.635675+00:00",
   "season": 2026,
   "sources": {
     "epl": {
       "ok": true,
-      "matches": 377,
+      "matches": 367,
       "freshEvents": 7,
       "standings": 20,
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
