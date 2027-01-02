@@ -2651,7 +2651,7 @@
         {
           "name": "Ante Budimir",
           "team": "CA Osasuna",
-          "matches": 17,
+          "matches": 18,
           "goals": 10,
           "assistsInScorerFeed": 0,
           "penalties": 5
@@ -2683,7 +2683,7 @@
         {
           "name": "Alejandro Grimaldo",
           "team": "Atlético Madrid",
-          "matches": 18,
+          "matches": 19,
           "goals": 8,
           "assistsInScorerFeed": 2,
           "penalties": 5
@@ -2715,7 +2715,7 @@
         {
           "name": "Sergio Camello",
           "team": "Rayo Vallecano",
-          "matches": 16,
+          "matches": 17,
           "goals": 7,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2737,6 +2737,14 @@
           "penalties": 1
         },
         {
+          "name": "Giuliano Simeone",
+          "team": "Atlético Madrid",
+          "matches": 19,
+          "goals": 6,
+          "assistsInScorerFeed": 3,
+          "penalties": 0
+        },
+        {
           "name": "Jude Bellingham",
           "team": "Real Madrid",
           "matches": 17,
@@ -2747,7 +2755,7 @@
         {
           "name": "Luka Sučić",
           "team": "Real Sociedad",
-          "matches": 18,
+          "matches": 19,
           "goals": 6,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2787,7 +2795,7 @@
         {
           "name": "Brugui",
           "team": "Levante UD",
-          "matches": 16,
+          "matches": 17,
           "goals": 5,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2801,14 +2809,6 @@
           "penalties": 0
         },
         {
-          "name": "Giuliano Simeone",
-          "team": "Atlético Madrid",
-          "matches": 18,
-          "goals": 5,
-          "assistsInScorerFeed": 3,
-          "penalties": 0
-        },
-        {
           "name": "Isaac",
           "team": "Sevilla FC",
           "matches": 16,
@@ -2819,7 +2819,7 @@
         {
           "name": "Jonathan David",
           "team": "Atlético Madrid",
-          "matches": 15,
+          "matches": 16,
           "goals": 5,
           "assistsInScorerFeed": 4,
           "penalties": 0
@@ -2827,7 +2827,15 @@
         {
           "name": "Jorge de Frutos",
           "team": "Rayo Vallecano",
-          "matches": 15,
+          "matches": 16,
+          "goals": 5,
+          "assistsInScorerFeed": 2,
+          "penalties": 0
+        },
+        {
+          "name": "Álvaro García",
+          "team": "Rayo Vallecano",
+          "matches": 17,
           "goals": 5,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -2851,7 +2859,7 @@
         {
           "name": "Iván Romero",
           "team": "Levante UD",
-          "matches": 17,
+          "matches": 18,
           "goals": 4,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -2867,7 +2875,7 @@
         {
           "name": "Mikel Oyarzabal",
           "team": "Real Sociedad",
-          "matches": 17,
+          "matches": 18,
           "goals": 4,
           "assistsInScorerFeed": 5,
           "penalties": 1
@@ -2883,7 +2891,7 @@
         {
           "name": "Orri Oskarsson",
           "team": "Real Sociedad",
-          "matches": 16,
+          "matches": 17,
           "goals": 4,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -2910,14 +2918,6 @@
           "matches": 11,
           "goals": 4,
           "assistsInScorerFeed": 0,
-          "penalties": 0
-        },
-        {
-          "name": "Álvaro García",
-          "team": "Rayo Vallecano",
-          "matches": 16,
-          "goals": 4,
-          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
@@ -2995,7 +2995,7 @@
         {
           "name": "Gonçalo Guedes",
           "team": "Real Sociedad",
-          "matches": 17,
+          "matches": 18,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3009,9 +3009,17 @@
           "penalties": 0
         },
         {
+          "name": "Julián Álvarez",
+          "team": "Atlético Madrid",
+          "matches": 13,
+          "goals": 3,
+          "assistsInScorerFeed": 6,
+          "penalties": 0
+        },
+        {
           "name": "Kang-in Lee",
           "team": "Atlético Madrid",
-          "matches": 18,
+          "matches": 19,
           "goals": 3,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3067,7 +3075,7 @@
         {
           "name": "Petar Ratkov",
           "team": "Levante UD",
-          "matches": 13,
+          "matches": 14,
           "goals": 3,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3091,7 +3099,7 @@
         {
           "name": "Umar Sadiq",
           "team": "Valencia CF",
-          "matches": 10,
+          "matches": 11,
           "goals": 3,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3123,15 +3131,15 @@
         {
           "name": "Adrià Pedrosa",
           "team": "Rayo Vallecano",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
-          "assistsInScorerFeed": 1,
+          "assistsInScorerFeed": 2,
           "penalties": 0
         },
         {
           "name": "Adrián de la Fuente",
           "team": "Levante UD",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
           "assistsInScorerFeed": 2,
           "penalties": 0
@@ -3139,7 +3147,7 @@
         {
           "name": "Aimar Oroz",
           "team": "CA Osasuna",
-          "matches": 8,
+          "matches": 9,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3227,7 +3235,7 @@
         {
           "name": "Dani Requena",
           "team": "Levante UD",
-          "matches": 15,
+          "matches": 16,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3265,17 +3273,9 @@
           "penalties": 0
         },
         {
-          "name": "Julián Álvarez",
-          "team": "Atlético Madrid",
-          "matches": 12,
-          "goals": 2,
-          "assistsInScorerFeed": 6,
-          "penalties": 0
-        },
-        {
           "name": "Karl Etta Eyong",
           "team": "Levante UD",
-          "matches": 12,
+          "matches": 13,
           "goals": 2,
           "assistsInScorerFeed": 1,
           "penalties": 0
@@ -3291,7 +3291,7 @@
         {
           "name": "Marc Pubill",
           "team": "Atlético Madrid",
-          "matches": 16,
+          "matches": 17,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 0
@@ -3323,7 +3323,7 @@
         {
           "name": "Pepelu",
           "team": "Valencia CF",
-          "matches": 17,
+          "matches": 18,
           "goals": 2,
           "assistsInScorerFeed": 0,
           "penalties": 2
@@ -3599,6 +3599,11 @@
           "assists": 3
         },
         {
+          "name": "Adrià Pedrosa",
+          "team": "Rayo Vallecano",
+          "assists": 2
+        },
+        {
           "name": "Aitor Ruibal",
           "team": "Real Betis",
           "assists": 2
@@ -3681,11 +3686,6 @@
         {
           "name": "Iker Luque",
           "team": "Racing Santander",
-          "assists": 2
-        },
-        {
-          "name": "Ilias Chakkour",
-          "team": "Villarreal CF",
           "assists": 2
         },
         {
@@ -3916,8 +3916,8 @@
       ],
       "goalsSource": "football-data.org v4 / competitions/PD/scorers (goal-ranked)",
       "assistsSource": "AS.com / dedicated asistencias-de-gol ranking",
-      "updatedAt": "2026-12-22T02:07:23Z"
+      "updatedAt": "2027-01-02T16:54:06Z"
     }
   },
-  "updatedAt": "2026-12-22T02:07:23Z"
+  "updatedAt": "2027-01-02T16:54:06Z"
 }
